@@ -40,7 +40,7 @@ The website allows users to browse and use curated recipes, as well as examine r
   
 # CONTENT STRUCTURE  
 ## Site map  
-
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/sm2.png "Site Map")
 
 ## Content types  
 ### Custom Content Types:  
@@ -97,9 +97,9 @@ The website allows users to browse and use curated recipes, as well as examine r
   
 ## Page templates  
 ### Recipe template:  
-
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/recipe.png "Site Map")
 ### Review template:  
-
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/review.png "Site Map")
  
 As our vision of the website developed, we included we expanded on the fields and information we wanted on both of these templates. This information can be seen above in content data type.  
   
@@ -181,9 +181,9 @@ The website will be hosted on a DigitalOcean Droplet. This offers an affordable,
 # BUDGETS  
   
 Cost of building the website:
-* The minimum cost of a droplet on DigitalOcean: 3.82 TTD
-* Domain: 1.17 TTD per year or .76 TTD per month.
-* Total: 0.58 TTD for one month.  
+* The minimum cost of a droplet on DigitalOcean: $33.82 TTD
+* Domain: $81.17 TTD per year or $6.76 TTD per month.
+* Total: $40.58 TTD for one month.  
   
 Revenue: 
 * The website will make revenue from Google Ads and sponsors.  
