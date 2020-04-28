@@ -156,13 +156,7 @@ The website will be hosted on a DigitalOcean Droplet. This offers an affordable,
 # ASSUMPTIONS  
 * Content addition- The addition of more recipes and restaurants even though some of the most popular local recipes and restaurants are included on the website.
 * Ongoing maintenance- When the website goes offline, maintenance would be needed.
-* Design and layout customisation options- Custom roles such as a Recipe Manager and Restaurant Reviewer were added. 
-* Migrating the site to the live server-The website is live at  trinieats.varion.co
-* Hosting- The website will be hosted using DigitalOcean Droplet.
-  
-* Content addition- The addition of more recipes and restaurants even though some of the most popular local recipes and restaurants are included on the website.
-* Ongoing maintenance- When the website goes offline, maintenance would be needed.
-* Design and layout customization options- Custom roles such as a Recipe Manager and Restaurant Reviewer were added. 
+* Design and layout customisation options- Custom roles such as a Recipe Manager and Restaurant Reviewer were added.
 * Migrating the site to the live server-The website is live at  trinieats.varion.co
 * Hosting- The website will be hosted using DigitalOcean Droplet.
   
