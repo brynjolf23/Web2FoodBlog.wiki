@@ -121,7 +121,7 @@ As our vision of the website developed, we included we expanded on the fields an
   
 # BROWSER AND DEVICE SUPPORT  
   
-The website is brand new, and does not need to support older browsers. Using information from this website: Browser Market Share Trinidad And Tobago, we determined that we should provide support for the following browsers, in particular:  
+The website is brand new, and does not need to support older browsers. Using information from this website: [Browser Market Share Trinidad And Tobago](https://gs.statcounter.com/browser-market-share/all/trinidad-and-tobago) we determined that we should provide support for the following browsers, in particular:  
 1. Google Chrome 
 2. Safari
 3. Mozilla Firefox
