@@ -1,72 +1,16 @@
-WEB II Documentation
-Group 3
+# WEB II Documentation
+**Group 3**
 
 Saheera Rambali,
 Saleem Ali
 Darrien Persad
 
-
-
-
-
-Specification
-
-Section
-Name
-Person
-1
-Overview
-Darrien✅
-2
-Team
-Darrien ✅
-3
-Goals
-Darrien✅
-4
-Phases
-Saheera✅
-5
-Content
-S ✅
-6
-Design
-Saheera
-7
-Functionality
-Darrien✅
-8
-Accessibility
-Darrien
-9
-Browser support
-Darrien ✅
-10
-Hosting
-Darrien
-11
-Ongoing support and maintenance
-S  ✅
-12
-Assumptions
-Saheera✅
-13
-Milestones
-s✅
-14
-Deadlines
-Saheera
-15
-Budget
-S ✅
-
-
-
-OVERVIEW✅
-For this project, the organization named TriniEats was created by our group. The main objective of TriniEats, is to provide persons - both locally, and internationally - with the best of what Trinidad and Tobago’s Cuisine has to offer. 
-Currently, there are websites, books and other resources that showcase Trinbagonian Cuisine. They all have shortcomings that TriniEats seeks to address, namely: lack of availability, costs associated with acquiring some of these resources (some recipe books are quite expensive), and the lack of updatability of these resources.
-TriniEats addresses these shortcomings, and accomplishes its main objective by utilizing a free-to-use, and publicly available website.
-The website allows users to browse and use curated recipes, as well as examine reviews of the local restaurant scene in Trinidad and Tobago. The addition of recipes to the TriniEats website will be based on a very comprehensive addition methodology that aims to guarantee, to a high level of confidence, that only the best recipes are admitted into the website. Similarly, the reviews of restaurants will be based on an established methodology that will facilitate reviews that are fair, unbiased, accurate, and so would act as a ‘review benchmark’ by our audience. 
+# OVERVIEW  
+  
+For this project, the organization named TriniEats was created by our group. The main objective of TriniEats, is to provide persons - both locally, and internationally - with the best of what Trinidad and Tobago’s Cuisine has to offer.   
+Currently, there are websites, books and other resources that showcase Trinbagonian Cuisine. They all have shortcomings that TriniEats seeks to address, namely: lack of availability, costs associated with acquiring some of these resources (some recipe books are quite expensive), and the lack of updatability of these resources.  
+TriniEats addresses these shortcomings and accomplishes its main objective by utilizing a free-to-use, and publicly available website.  
+The website allows users to browse and use curated recipes, as well as examine reviews of the local restaurant scene in Trinidad and Tobago. The addition of recipes to the TriniEats website will be based on a very comprehensive addition methodology that aims to guarantee, to a high level of confidence, that only the best recipes are admitted into the website. Similarly, the reviews of restaurants will be based on an established methodology that will facilitate reviews that are fair, unbiased, accurate, and so would act as a ‘review benchmark’ by our audience.   
 PROJECT TEAM✅
 
 Name
