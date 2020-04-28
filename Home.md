@@ -104,6 +104,72 @@ The website allows users to browse and use curated recipes, as well as examine r
 As our vision of the website developed, we included we expanded on the fields and information we wanted on both of these templates. This information can be seen above in content data type.  
   
 # DESIGN
+2 static pages- Home page and the contact page.  
+  
+### Home  
+  
+We wanted to include certain sections in the home page such as: 
+* Landing image and website introduction 
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/1.png)  
+  
+* recipe categories  
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/2.png)   
+  
+* one featured restaurant of the month
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/3.png)   
+  
+* the latest and greatest recipes
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/4.png)  
+  
+* one featured recipe
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/5.png)  
+  
+* a staff introduction
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/6.png)  
+  
+We added animations and hover states(push) to some of the buttons on the home page and decided to use a customized theme with colors including burgundy, white and black to fit the Trinbagonian aesthetic.  
+  
+### Contact page:  
+  
+* Landing image
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/7.png)  
+  
+* Staff Joining
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/8.png)  
+  
+* A user interaction section- Messages about anything from anyone.
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/9.png)  
+  
+### Other pages: (all dynamic)  
+  
+* List of Recipes- pill feature was used for the recipe categories to create a more refined search in a non-intrusive way. Makes it very easy for the user to select if they already have an idea on what they are looking for.  
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/11.png)  
+  
+* List of Restaurants- also uses the pill feature.
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/22.png)  
+  
+* Single Recipe- includes a cover image of the finished product, name of recipe, author of the recipe, level of difficulty, star rating, cooking time, serving size, personal rating, ingredients, and the cooking instructions.  
+  
+* Single Restaurant review- includes a cover image of the interior/exterior of the place, name of the restaurant, star rating, the restaurant reviewer’s name, the average waiting time at the place, the price range, a customer service rating, a review and some restaurant information(contact, location, opening hours, etc.).  
+  
+* Recipe Category- uses the card concept as well.  
+  
+* Restaurant Review Category- same card concept.  
+  
+We insisted on using the concept of cards because it is scalable on different devices. All images on the recipe and restaurant page were resized to an aspect ratio of 16:9 to ensure all cards were uniformed.  
+  
+Materialize.css was used to create the frontend of the dynamic pages. It provides a responsive framework and a clean-cut design.  
+  
+### Responsiveness:  
+  
+* On a desktop: Preview
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/33.png)  
+  
+* On a tablet: Preview for 768px
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/44.png)  
+  
+* On a mobile: Preview for 360px
+![alt text](https://github.com/brynjolf23/Web2FoodBlog/blob/master/images/44.png)  
   
 # FUNCTIONALITY  
 1. SSL Support. To be compliant with most browser standards, and for the general safety and privacy of the end user, the website has to provide SSL to ensure that communication between itself and clients is secure.  
