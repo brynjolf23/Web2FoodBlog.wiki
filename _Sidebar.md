@@ -1,3 +1,6 @@
+
+***
+
 #### [Goals](https://github.com/brynjolf23/Web2FoodBlog/wiki#group-3)
 
 ***
@@ -55,3 +58,5 @@
 ***
 
 #### [Budgets](https://github.com/brynjolf23/Web2FoodBlog/wiki#budgets)
+
+***
